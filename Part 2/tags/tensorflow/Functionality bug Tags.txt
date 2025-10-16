@@ -1,0 +1,21 @@
+[
+    "type:performance",
+    "comp:core",
+    "comp:ops",
+    "comp:runtime",
+    "comp:data",
+    "comp:dist-strat",
+    "comp:eager",
+    "comp:tf.function",
+    "comp:gpu",
+    "comp:gpu:tensorrt",
+    "comp:tpus",
+    "comp:xla",
+    "comp:lite",
+    "comp:lite-kernels",
+    "comp:micro",
+    "comp:autograph",
+    "comp:grappler",
+    "comp:signal",
+    "prtype:bugfix"
+]
